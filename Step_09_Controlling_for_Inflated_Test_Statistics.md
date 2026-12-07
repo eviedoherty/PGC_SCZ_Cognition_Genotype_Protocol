@@ -21,7 +21,7 @@ __Note__: As we are using a MLM (fastGWA), genomic inflation should already be a
 
 __Note__: PGC dosage marker call files contain variants with an INFO score >0.1 and MAF >0.005, meaning these baseline parameters can be adjusted to ensure the lambda GC values falls within the range.  
 
-INFO scores and frequency metrics can be found in the corresponding .dosage.info files belonging to the original dosage marker outputs. A list of variants failing to exceed the adjusted thresholds can be derived from these files for extraction during re-analysis. Where the lambda GC falls outside the desired range, the association analysis (fastGWA), should be re-run with the –extract function to remove the poor-quality variants.
+INFO scores and frequency metrics can be found in the corresponding .dosage.info files belonging to the original dosage marker outputs. A list of variants failing to exceed the adjusted thresholds can be derived from these files for extraction during re-analysis. Where the lambda GC falls outside the desired range, the association analysis (fastGWA), should be re-run with the –extract function (or similar) to retain the high-quality variants. 
 
 
 ## Running Lambda GC in Snellius
