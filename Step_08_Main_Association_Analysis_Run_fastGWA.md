@@ -60,7 +60,7 @@ FID and IID columns should match those in the chromosome sample (.sample), and G
 
 ## Covariates 
 
-Each genetic analysis should be covaried for age, sex and a subset of the principal components derived in each cohort using the PCA (see Principal Component Estimation). The first four PCs should be included as covariates in all association analyses, alongside any additional PCs that are nominally significantly associated with the *g*-factor phenotype (P < 0.05). 
+Each genetic analysis should be covaried for age, sex and a subset of the principal components derived in each cohort using the PCA (see __Principal Component Estimation__). The first four PCs should be included as covariates in all association analyses, alongside any additional PCs that are nominally significantly associated with the *g*-factor phenotype (P < 0.05). 
 
 FastGWA requires continuous (--qcovar) and categorical (--covar) variables to be divided into separate files. Please ensure that covariate data is accompanied by identical FIDs and IIDs that match the .sample file belonging to the genotype files. 
 
