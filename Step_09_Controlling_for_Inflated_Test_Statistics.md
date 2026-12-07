@@ -13,9 +13,9 @@ for i in {1..22}; do
 done
 ```
 
-The lambda GC value should fall within the desired range of 1.0-1.4 before the inclusion of principal components and 1.0-1.15 after the inclusion of principal components as covariates.  
+The lambda GC value should fall within the desired range of 1.0-1.15 after principal component adjustment.  
 
-Although unlikely, in the case that the lambda GC value exceeds desired thresholds, quality control parameters should be adjusted i.e. made more stringent, until the value falls within normal range.  
+Although unlikely, in the case that the lambda GC value exceeds desired thresholds, quality control parameters should be adjusted i.e. made more stringent, until the value falls within normal range. Please ensure to make note of any parameter adjustments made to the data. For any queries or concerns around lambda GC values, please reach out to e.doherty37@universityofgalway.ie for advice. 
 
 __Note__: As we are using a MLM (fastGWA), genomic inflation should already be accounted for through inclusion of the GRM. 
 
