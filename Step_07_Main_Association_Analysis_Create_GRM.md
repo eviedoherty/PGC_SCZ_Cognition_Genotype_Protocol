@@ -49,7 +49,7 @@ do
     plink2 \ 
         --bgen /path/to/per/chr/files/chr${chr}_merged.bgen ref-first \ 
         --sample /path/to/per/chr/files/chr${chr}_merged.sample \ 
-        --indep-pairwise 1000 100 0.9 \ 
+        --indep-pairwise 100kb 10 0.01 \ 
         --extract /path/to/snplist/hapmap3_CEU.snplist \ 
         --rm-dup force-first \ 
         --out /path/for/output/file/chr${chr}_prune 
